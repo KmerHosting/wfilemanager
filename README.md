@@ -67,6 +67,6 @@ configuration or certificates shared with other services.
 
 ## License
 
-wFileManager is licensed under the **GNU General Public License v3.0 only (GPL-3.0-only)**. See [LICENSE](LICENSE).
+wFileManager is free software under the [GNU GPL-3.0-only](LICENSE).
 
 Versions previously released under the MIT License remain available under the rights granted at the time of their release. See [NOTICE](NOTICE).
